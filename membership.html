@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AJ Performance | Membership</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    /* ===== RESET ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #0b0b0b;
+      color: #ffffff;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+
+      background:
+        linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)),
+        url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438");
+
+      background-size: cover;
+      background-position: center;
+    }
+
+    .hero h1 {
+      font-size: 56px;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    .hero span {
+      color: #e10600;
+    }
+
+    .hero p {
+      margin-top: 15px;
+      color: #ddd;
+      font-size: 18px;
+    }
+
+    /* ===== MAIN SECTION ===== */
+    section {
+      padding: 80px 8%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    /* ===== VISUAL GRID ===== */
+    .visual {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .visual img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+      filter: brightness(0.7);
+      transition: 0.3s ease;
+    }
+
+    .visual img:hover {
+      filter: brightness(0.9);
+      transform: scale(1.03);
+    }
+
+    /* ===== FORM ===== */
+    .form-box {
+      background: #111;
+      padding: 45px;
+      border-left: 5px solid #e10600;
+    }
+
+    .form-box h2 {
+      font-size: 34px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .form-box p {
+      color: #bbb;
+      margin-bottom: 30px;
+      font-size: 15px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    input,
+    select,
+    textarea {
+      background: #0b0b0b;
+      border: 1px solid #222;
+      padding: 14px;
+      color: #fff;
+      font-size: 15px;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+      color: #777;
+    }
+
+    select {
+      color: #bbb;
+    }
+
+    textarea {
+      resize: none;
+      height: 100px;
+    }
+
+    button {
+      padding: 16px;
+      background: #e10600;
+      color: #fff;
+      border: none;
+      font-size: 15px;
+      font-weight: bold;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: 0.3s;
+      letter-spacing: 1px;
+    }
+
+    button:hover {
+      background: #ff1c1c;
+      transform: scale(1.05);
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 25px;
+      color: #777;
+      font-size: 14px;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      section {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 42px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <h1>Join <span>AJ Performance</span></h1>
+      <p>Take the first step toward your transformation</p>
+    </div>
+  </div>
+
+  <!-- MEMBERSHIP SECTION -->
+  <section>
+
+    <!-- VISUAL SIDE -->
+    <div class="visual">
+      <img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba" alt="">
+      <img src="https://images.unsplash.com/photo-1534367610401-9f5ed68180aa" alt="">
+      <img src="https://images.unsplash.com/photo-1594737625785-c0c4c8b8a5aa" alt="">
+      <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba" alt="">
+    </div>
+
+    <!-- FORM SIDE -->
+    <div class="form-box">
+      <h2>Membership Form</h2>
+      <p>Fill in your details and we’ll contact you shortly.</p>
+      <form action="send.php" method="POST">
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+        <input type="tel" name="phone" placeholder="Phone Number">
+        <select name="plan" required>
+          <option value="">Select Membership Plan</option>
+          <option>Monthly</option>
+          <option>3 Months</option>
+          <option>6 Months</option>
+          <option>Annual</option>
+        </select>
+        <textarea name="message" placeholder="Your fitness goals (optional)"></textarea>
+        <button type="submit" class="submit">Submit Membership</button>
+      </form>
+    </div>
+  </section>
+  <!-- FOOTER -->
+  <footer>
+    © 2026 AJ Performance. All Rights Reserved.
+  </footer>
+  <script>
+    const submit = document.querySelector(".submit");
+    submit.addEventListener("click",() =>{
+      submit.innerHTML = "Form Submitted!";
+      submit.style.backgroundColor = "green";
+      alert("Form Submitted!");
+    });
+  </script>
+</body>
+</html>

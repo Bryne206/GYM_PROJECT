@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AJ IRON GYM</title>
+  <link rel="stylesheet" href="gym.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h1>AJ IRON GYM</h1>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Programs</a></li>
+      <li><a href="#">Gallery</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO-SECTion -->
+  <div class="hero">
+    <div class="hero-content">
+      <h2>Train With <span>Intensity</span></h2>
+      <p>Build strength, confidence, and discipline in a powerful environment.</p>
+      <a href="#" class="btn">Join Now</a>
+    </div>
+  </div>
+
+  <!---------- WHAT WE ARE ABOUT -->
+  <section class="reveal">
+    <h2 class="section-title">About <span>Us</span></h2>
+    <div class="about">
+      <img src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1" alt="Gym training">
+      <div class="about-text">
+        <p>
+          AJ Iron Gym is built for serious athletes and beginners alike.
+          We focus on results, discipline, and a strong community.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE PROGRAMS WE OFFER----------->
+  <section class="reveal">
+    <h2 class="section-title">Our <span>Programs</span></h2>
+    <div class="programs">
+      <div class="program-card">
+        <img src="https://images.unsplash.com/photo-1517964603305-721ff24c04d8">
+        <div>
+          <h3>Strength Training</h3>
+          <p>Build muscle and raw power.</p>
+        </div>
+      </div>
+
+      <div class="program-card">
+        <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e">
+        <div>
+          <h3>Cardio Fitness</h3>
+          <p>Burn fat and improve endurance.</p>
+        </div>
+      </div>
+
+      <div class="program-card">
+        <img src="https://images.unsplash.com/photo-1594737625785-c0c4c8b8a5aa">
+        <div>
+          <h3>Personal Coaching</h3>
+          <p>One-on-one expert training.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THIS IS THE GYM GALLERY -->
+  <section class="reveal">
+    <h2 class="section-title">Gym <span>Gallery</span></h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba">
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438">
+      <img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba">
+      <img src="https://images.unsplash.com/photo-1534367610401-9f5ed68180aa">
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta">
+    <h2>Transform Your Body Today</h2>
+    <a href="membership.html" class="btn">Get Membership</a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Iron Core Gym. All Rights Reserved.
+  </footer>
+
+<script>
+  const sections = document.querySelectorAll(".reveal");
+
+  function revealOnScroll() {
+    sections.forEach(section => {
+      const sectionTop = section.getBoundingClientRect().top;
+      const screenHeight = window.innerHeight;
+      
+      if (sectionTop < screenHeight - 100) {
+        section.classList.add("active");
+      }
+    });
+  }
+  window.addEventListener("scroll", revealOnScroll);
+  revealOnScroll();
+  
+  const toggle = document.querySelector(".cta a");
+  const body = document.querySelector("body");
+  toggle.addEventListener("click", () => {
+    body.style.backgroundColor = 'green';
+  })
+</script>
+</body>
+</html>
