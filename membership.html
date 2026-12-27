@@ -22,13 +22,13 @@
         <a href="classes.html">Classes</a>
         <a href="membership.html" aria-current="page">Membership</a>
         <a href="the-gym.html">The gym</a>
-        <a class="btn small dark" href="account.html">My gym</a>
+        <a class="btn small" href="account.html">My gym</a>
       </nav>
     </div>
   </header>
   <main id="main">
     <div class="steel">
-      <div class="wrap page-head"><h1>Choose your plate</h1><p class="lead">Every plan includes the full gym floor and all classes.</p></div>
+      <div class="wrap page-head"><h1 data-roll>Choose your plate</h1><p class="lead">Every plan includes the full gym floor and all classes.</p></div>
       <form class="wrap chooser" id="choose" style="padding-bottom:var(--gap)">
         <div>
           <fieldset><legend class="skip">Membership length</legend><div class="options" id="options"></div></fieldset>
@@ -54,7 +54,9 @@
     </div>
   </footer>
   <div class="toast" id="toast" role="status"></div>
+  <script src="vendor/lenis.min.js"></script>
   <script src="js/gym.js"></script>
   <script src="js/membership.js"></script>
+  <script src="js/motion.js"></script>
 </body>
 </html>

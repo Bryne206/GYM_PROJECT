@@ -2,7 +2,7 @@
    and resized for this site, with keyboard focus added. */
 
 /* Button fill on hover, by LeryLey (big-baboon-18) */
-.btn { position: relative; overflow: hidden; isolation: isolate; --fill: var(--red-deep); }
+.btn { position: relative; overflow: hidden; isolation: isolate; --fill: var(--red); }
 .btn::before {
   content: "";
   position: absolute;
@@ -16,12 +16,10 @@
   transform: translateY(50%);
   transition: width .5s;
 }
-.btn.dark { --fill: var(--red); }
 .btn.light { --fill: var(--steel-mid); }
 .btn.line { --fill: rgb(0 0 0 / .14); }
 .btn:is(:hover, :focus-visible):not(:disabled)::before { width: calc(200% + 60px); }
-.btn:hover { background: var(--red); }
-.btn.dark:hover { background: var(--ink); }
+.btn:hover { background: var(--ink); }
 .btn.light:hover { background: var(--white); }
 .btn.line:hover { background: transparent; }
 .btn:disabled:hover { background: var(--steel); }

@@ -30,12 +30,12 @@ function draw() {
   $("#bookings").innerHTML = next.length
     ? `<ul class="rows">${next.map(b => `<li><span><b>${esc(b.name)}</b><br><span class="soft">${new Date(b.at).toLocaleString("en-GB", { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}</span></span>
         <button class="btn small line" data-do="cancel" data-key="${esc(b.key)}" aria-label="Cancel ${esc(b.name)}">Cancel</button></li>`).join("")}</ul>`
-    : `<div class="empty"><p>No classes booked.</p><a class="btn dark" href="classes.html">See the timetable</a></div>`;
+    : `<div class="empty"><p>No classes booked.</p><a class="btn" href="classes.html">See the timetable</a></div>`;
 
   const best = Math.max(...lifts.map(l => l.kg));
   $("#lifts").innerHTML = lifts.length
     ? `<ul class="rows">${lifts.map(l => `<li><b>${l.kg} kg${l.kg === best ? " (best)" : ""}</b><span class="soft">${longDate(l.at)}</span></li>`).join("")}</ul>`
-    : `<div class="empty"><p>No lifts saved. Load the bar on the home page and save it.</p><a class="btn dark" href="index.html">Load the bar</a></div>`;
+    : `<div class="empty"><p>No lifts saved. Load the bar on the home page and save it.</p><a class="btn" href="index.html">Load the bar</a></div>`;
 }
 
 $("#dash").addEventListener("click", e => {

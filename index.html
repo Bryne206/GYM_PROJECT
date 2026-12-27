@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AJ Iron Gym</title>
   <meta name="description" content="Strength training, cardio and one-on-one coaching for serious athletes and beginners alike.">
-  <meta name="theme-color" content="#cc121b">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="gym.css">
@@ -15,64 +15,92 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="top">
     <div class="wrap">
-      <a class="brand" href="index.html" aria-current="page"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="14.5" fill="none" stroke="#cc121b" stroke-width="1.5"/><circle cx="20" cy="20" r="5.5" fill="#cc121b"/></svg>AJ Iron Gym</a>
+      <a class="brand" href="index.html" aria-current="page"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#cc121b"/><circle cx="20" cy="20" r="14.5" fill="none" stroke="#fff" stroke-width="1.5"/><circle cx="20" cy="20" r="5.5" fill="#fff"/></svg>AJ Iron Gym</a>
       <button class="menu btn small line" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav class="nav" id="nav" aria-label="Main">
         <a href="programs.html">Programs</a>
         <a href="classes.html">Classes</a>
         <a href="membership.html">Membership</a>
         <a href="the-gym.html">The gym</a>
-        <a class="btn small light" href="account.html">My gym</a>
+        <a class="btn small" href="account.html">My gym</a>
       </nav>
     </div>
   </header>
   <main id="main">
-    <section class="hero">
-      <div class="wrap hero-text">
-        <h1>Everyone starts with an empty bar.</h1>
-        <div>
-          <p class="lead">Build strength, confidence and discipline at AJ Iron Gym.</p>
-          <div class="btn-row"><a class="btn light" href="membership.html">See memberships</a><a class="btn line" href="classes.html">Book a class</a></div>
+    <section class="arena">
+      <div class="pin">
+        <canvas id="barbell" aria-hidden="true"></canvas>
+        <div class="bar flat" aria-hidden="true"><div class="sleeve left"></div><div class="collar"></div><div class="shaft"></div><div class="collar"></div><div class="sleeve right"></div></div>
+        <div class="scene-one">
+          <div>
+            <h1>Everyone starts<br>with an empty bar.</h1>
+            <p class="lead">Build strength, confidence and discipline at AJ Iron Gym.</p>
+            <div class="btn-row"><a class="btn" href="membership.html">See memberships</a><a class="btn line" href="classes.html">Book a class</a></div>
+          </div>
+          <div class="loader-panel">
+            <div class="total"><output id="total" for="plates">20 kg</output><p id="remark">Just the bar. This is where everyone starts.</p></div>
+            <div class="plate-buttons" id="plates" role="group" aria-label="Load the bar"></div>
+            <div class="hero-actions"><button class="btn small" type="button" id="lift">Lift it</button><button class="btn small line" type="button" id="off">Take a pair off</button></div>
+          </div>
         </div>
-      </div>
-      <div class="bar" aria-hidden="true"><div class="sleeve left"></div><div class="collar"></div><div class="shaft"></div><div class="collar"></div><div class="sleeve right"></div></div>
-      <div class="wrap loader-panel">
-        <div class="total"><output id="total" for="plates">20 kg</output><p id="remark">Just the bar. This is where everyone starts.</p></div>
-        <div class="plate-buttons" id="plates" role="group" aria-label="Load the bar"></div>
-        <div class="hero-actions"><button class="btn small light" type="button" id="save">Save this lift</button><button class="btn small line" type="button" id="off">Take a pair off</button></div>
-      </div>
-    </section>
-
-    <section class="section wrap about">
-      <img src="images/rack.jpg" alt="A long rack of dumbbells with a member training at the far end" width="1800" height="1200">
-      <div>
-        <h2>For serious athletes and beginners alike.</h2>
-        <p class="lead">We focus on results, discipline and a strong community. If you have never touched a barbell, a coach will show you how.</p>
-        <a class="btn dark" href="the-gym.html">Look around the gym</a>
-      </div>
-    </section>
-
-    <section class="wrap">
-      <div class="head-row"><h2>Three ways to train</h2><a class="btn line" href="programs.html">Compare programs</a></div>
-      <div class="trio">
-        <a href="programs.html#strength"><img src="images/strength.jpg" alt="" loading="lazy"><div><h3 class="display">Strength training</h3><p>Build muscle and raw power.</p></div></a>
-        <a href="programs.html#cardio"><img src="images/cardio.jpg" alt="" loading="lazy"><div><h3 class="display">Cardio fitness</h3><p>Burn fat and improve endurance.</p></div></a>
-        <a href="programs.html#coaching"><img src="images/coaching.jpg" alt="" loading="lazy" style="object-position:50% 25%"><div><h3 class="display">Personal coaching</h3><p>One-on-one expert training.</p></div></a>
+        <div class="scene-two">
+          <div>
+            <h2>For serious athletes and beginners alike.</h2>
+            <p class="lead soft">We focus on results, discipline and a strong community. If you have never touched a barbell, a coach will show you how.</p>
+            <a class="btn" href="the-gym.html">Look around the gym</a>
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="section">
       <div class="wrap">
-        <div class="head-row"><h2>Longer plan, bigger plate</h2><p class="lead soft">The number on each plate is how many months you get. The more months, the less each one costs.</p></div>
+        <div class="head-row"><h2 data-roll>Three ways to train</h2><a class="btn line" href="programs.html">Compare programs</a></div>
+        <div class="trio">
+          <a href="programs.html#strength" data-open><img src="images/strength.jpg" alt="" data-drift><div><h3 class="display">Strength training</h3><p>Build muscle and raw power.</p></div></a>
+          <a href="programs.html#cardio" data-open><img src="images/cardio.jpg" alt="" data-drift><div><h3 class="display">Cardio fitness</h3><p>Burn fat and improve endurance.</p></div></a>
+          <a href="programs.html#coaching" data-open><img src="images/coaching.jpg" alt="" data-drift style="object-position:50% 25%"><div><h3 class="display">Personal coaching</h3><p>One-on-one expert training.</p></div></a>
+        </div>
+      </div>
+      <div class="strip-photos" aria-hidden="true"><div class="strip-track">
+          <img src="images/strength.jpg" alt="" loading="lazy" width="1400" height="1050">
+          <img src="images/grip.jpg" alt="" loading="lazy" width="1400" height="1050">
+          <img src="images/floor.jpg" alt="" loading="lazy" width="1400" height="1050">
+          <img src="images/row.jpg" alt="" loading="lazy" width="1400" height="1050">
+          <img src="images/deadlift.jpg" alt="" loading="lazy" width="1400" height="1050">
+          <img src="images/squat.jpg" alt="" loading="lazy" width="1400" height="1050">
+          <img src="images/rest.jpg" alt="" loading="lazy" width="1400" height="1050">
+          <img src="images/squat-rack.jpg" alt="" loading="lazy" width="1400" height="1050">
+          <img src="images/strength.jpg" alt="" loading="lazy" width="1400" height="1050">
+          <img src="images/grip.jpg" alt="" loading="lazy" width="1400" height="1050">
+          <img src="images/floor.jpg" alt="" loading="lazy" width="1400" height="1050">
+          <img src="images/row.jpg" alt="" loading="lazy" width="1400" height="1050">
+          <img src="images/deadlift.jpg" alt="" loading="lazy" width="1400" height="1050">
+          <img src="images/squat.jpg" alt="" loading="lazy" width="1400" height="1050">
+          <img src="images/rest.jpg" alt="" loading="lazy" width="1400" height="1050">
+          <img src="images/squat-rack.jpg" alt="" loading="lazy" width="1400" height="1050">
+        </div></div>
+    </section>
+
+    <section class="section steel" style="overflow:clip">
+      <div class="wrap">
+        <div class="head-row"><h2 data-roll>Longer plan, bigger plate</h2><p class="lead soft">The number on each plate is how many months you get. The more months, the less each one costs.</p></div>
         <div class="plans">
-          <a class="plan-link" href="membership.html?plan=monthly" data-plan-disc="monthly" style="--size:58%"><span><strong>Monthly</strong><span data-plan-price="monthly"></span></span></a>
-          <a class="plan-link" href="membership.html?plan=quarter" data-plan-disc="quarter" style="--size:72%"><span><strong>3 months</strong><span data-plan-price="quarter"></span></span></a>
-          <a class="plan-link" href="membership.html?plan=half" data-plan-disc="half" style="--size:86%"><span><strong>6 months</strong><span data-plan-price="half"></span></span></a>
-          <a class="plan-link" href="membership.html?plan=annual" data-plan-disc="annual" style="--size:100%"><span><strong>Annual</strong><span data-plan-price="annual"></span></span></a>
+          <a class="plan-link" href="membership.html?plan=monthly" data-plan-disc="monthly" data-roll-in style="--size:58%;--i:0"><span><strong>Monthly</strong><span data-plan-price="monthly"></span></span></a>
+          <a class="plan-link" href="membership.html?plan=quarter" data-plan-disc="quarter" data-roll-in style="--size:72%;--i:1"><span><strong>3 months</strong><span data-plan-price="quarter"></span></span></a>
+          <a class="plan-link" href="membership.html?plan=half" data-plan-disc="half" data-roll-in style="--size:86%;--i:2"><span><strong>6 months</strong><span data-plan-price="half"></span></span></a>
+          <a class="plan-link" href="membership.html?plan=annual" data-plan-disc="annual" data-roll-in style="--size:100%;--i:3"><span><strong>Annual</strong><span data-plan-price="annual"></span></span></a>
         </div>
       </div>
     </section>
 
+    <section class="closing">
+      <img src="images/rack.jpg" alt="" loading="lazy" data-drift>
+      <div class="wrap">
+        <h2 data-roll>Come and lift with us.</h2>
+        <div class="btn-row"><a class="btn light" href="membership.html">See memberships</a><a class="btn line" href="classes.html">Book a class</a></div>
+      </div>
+    </section>
   </main>
   <footer class="foot">
     <div class="wrap">
@@ -85,7 +113,10 @@
     </div>
   </footer>
   <div class="toast" id="toast" role="status"></div>
+  <script src="vendor/lenis.min.js"></script>
   <script src="js/gym.js"></script>
   <script src="js/home.js"></script>
+  <script src="js/motion.js"></script>
+  <script type="module" src="js/barbell.js" onerror="useFlatBar()"></script>
 </body>
 </html>
