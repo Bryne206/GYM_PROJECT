@@ -22,29 +22,30 @@
         <a href="classes.html">Classes</a>
         <a href="membership.html">Membership</a>
         <a href="the-gym.html">The gym</a>
-        <a class="btn small dark" href="account.html">My gym</a>
+        <a class="btn small" href="account.html">My gym</a>
       </nav>
     </div>
   </header>
   <main id="main">
-    <div class="wrap page-head"><h1>Pick how you want to train</h1><p class="lead">Every membership includes all three. Start with one and move between them whenever you like.</p></div>
+    <div class="wrap page-head"><h1 data-roll>Pick how you want to train</h1><p class="lead">Every membership includes all three. Start with one and move between them whenever you like.</p></div>
     <div class="wrap" style="padding-bottom:var(--gap)">
       <section class="program" id="strength">
-        <img src="images/strength.jpg" alt="A member pressing a loaded barbell overhead in a rack">
-        <div><h2>Strength training</h2><p class="lead">Build muscle and raw power with the squat, press and deadlift.</p><dl class="facts"><div><dt>Good for</dt><dd>Getting stronger, or learning to lift from nothing</dd></div><div><dt>You will use</dt><dd>Barbells, racks, dumbbells</dd></div><div><dt>Class size</dt><dd>Up to 12</dd></div></dl><a class="btn" href="classes.html?kind=Strength">See strength classes</a></div>
+        <div class="frame" data-open><img src="images/strength.jpg" alt="A member pressing a loaded barbell overhead in a rack" data-drift></div>
+        <div><h2 data-roll>Strength training</h2><p class="lead">Build muscle and raw power with the squat, press and deadlift.</p><dl class="facts"><div><dt>Good for</dt><dd>Getting stronger, or learning to lift from nothing</dd></div><div><dt>You will use</dt><dd>Barbells, racks, dumbbells</dd></div><div><dt>Class size</dt><dd>Up to 12</dd></div></dl><a class="btn" href="classes.html?kind=Strength">See strength classes</a></div>
       </section>
       <section class="program" id="cardio">
-        <img src="images/cardio.jpg" alt="A man training with heavy battle ropes">
-        <div><h2>Cardio fitness</h2><p class="lead">Burn fat and improve endurance with ropes, rowers and intervals.</p><dl class="facts"><div><dt>Good for</dt><dd>Stamina, weight loss, a hard forty minutes</dd></div><div><dt>You will use</dt><dd>Battle ropes, rowers, treadmills</dd></div><div><dt>Class size</dt><dd>Up to 18</dd></div></dl><a class="btn" href="classes.html?kind=Cardio">See cardio classes</a></div>
+        <div class="frame" data-open><img src="images/cardio.jpg" alt="A man training with heavy battle ropes" data-drift></div>
+        <div><h2 data-roll>Cardio fitness</h2><p class="lead">Burn fat and improve endurance with ropes, rowers and intervals.</p><dl class="facts"><div><dt>Good for</dt><dd>Stamina, weight loss, a hard forty minutes</dd></div><div><dt>You will use</dt><dd>Battle ropes, rowers, treadmills</dd></div><div><dt>Class size</dt><dd>Up to 18</dd></div></dl><a class="btn" href="classes.html?kind=Cardio">See cardio classes</a></div>
       </section>
       <section class="program" id="coaching">
-        <img src="images/coaching.jpg" alt="A man curling a heavy barbell">
-        <div><h2>Personal coaching</h2><p class="lead">One-on-one expert training, built around what you want to change.</p><dl class="facts"><div><dt>Good for</dt><dd>A clear goal, an old injury, a stuck lift</dd></div><div><dt>You will use</dt><dd>A plan written for you</dd></div><div><dt>Class size</dt><dd>You and a coach, or a coaching hour for three</dd></div></dl><a class="btn" href="classes.html?kind=Coaching">See coaching hours</a></div>
+        <div class="frame" data-open><img src="images/coaching.jpg" alt="A man curling a heavy barbell" data-drift></div>
+        <div><h2 data-roll>Personal coaching</h2><p class="lead">One-on-one expert training, built around what you want to change.</p><dl class="facts"><div><dt>Good for</dt><dd>A clear goal, an old injury, a stuck lift</dd></div><div><dt>You will use</dt><dd>A plan written for you</dd></div><div><dt>Class size</dt><dd>You and a coach, or a coaching hour for three</dd></div></dl><a class="btn" href="classes.html?kind=Coaching">See coaching hours</a></div>
       </section>
     </div>
     <section class="closing">
+      <img src="images/rack.jpg" alt="" loading="lazy" data-drift>
       <div class="wrap">
-        <h2>Come and lift with us.</h2>
+        <h2 data-roll>Come and lift with us.</h2>
         <div class="btn-row"><a class="btn light" href="membership.html">See memberships</a><a class="btn line" href="classes.html">Book a class</a></div>
       </div>
     </section>
@@ -60,6 +61,8 @@
     </div>
   </footer>
   <div class="toast" id="toast" role="status"></div>
+  <script src="vendor/lenis.min.js"></script>
   <script src="js/gym.js"></script>
+  <script src="js/motion.js"></script>
 </body>
 </html>

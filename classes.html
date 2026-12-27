@@ -22,12 +22,12 @@
         <a href="classes.html" aria-current="page">Classes</a>
         <a href="membership.html">Membership</a>
         <a href="the-gym.html">The gym</a>
-        <a class="btn small dark" href="account.html">My gym</a>
+        <a class="btn small" href="account.html">My gym</a>
       </nav>
     </div>
   </header>
   <main id="main">
-    <div class="wrap page-head"><h1>This week’s classes</h1><p class="lead">Pick a day and book your place. You can cancel from here or from My gym.</p></div>
+    <div class="wrap page-head"><h1 data-roll>This week’s classes</h1><p class="lead">Pick a day and book your place. You can cancel from here or from My gym.</p></div>
     <div class="wrap" style="padding-bottom:var(--gap)">
       <div class="tools"><div class="days" id="days" role="group" aria-label="Day"></div><div class="kinds" id="kinds" role="group" aria-label="Type of class"></div></div>
       <h2 id="day-name" style="font-size:2.5rem;margin-bottom:20px" aria-live="polite"></h2>
@@ -45,7 +45,9 @@
     </div>
   </footer>
   <div class="toast" id="toast" role="status"></div>
+  <script src="vendor/lenis.min.js"></script>
   <script src="js/gym.js"></script>
   <script src="js/classes.js"></script>
+  <script src="js/motion.js"></script>
 </body>
 </html>

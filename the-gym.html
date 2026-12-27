@@ -22,12 +22,12 @@
         <a href="classes.html">Classes</a>
         <a href="membership.html">Membership</a>
         <a href="the-gym.html" aria-current="page">The gym</a>
-        <a class="btn small dark" href="account.html">My gym</a>
+        <a class="btn small" href="account.html">My gym</a>
       </nav>
     </div>
   </header>
   <main id="main">
-    <div class="wrap page-head"><h1>Look around</h1><p class="lead">A gym built for serious athletes and beginners alike. Tap any photo to see it larger.</p></div>
+    <div class="wrap page-head"><h1 data-roll>Look around</h1><p class="lead">A gym built for serious athletes and beginners alike. Tap any photo to see it larger.</p></div>
     <div class="wrap"><div class="gallery">
         <button type="button"><img src="images/rack.jpg" alt="Rows of dumbbells on the main floor" loading="lazy"></button>
         <button type="button"><img src="images/grip.jpg" alt="A lifter tightening their grip on a barbell" loading="lazy"></button>
@@ -40,7 +40,7 @@
         <button type="button"><img src="images/rest.jpg" alt="A member resting between sets" loading="lazy"></button>
       </div></div>
     <section class="section wrap split" id="ask">
-      <div><h2>Ask us anything</h2><p class="lead soft" style="margin-top:20px">Not sure which plan fits, or nervous about your first visit? Write to us. This form is a demo, so nothing is sent yet.</p></div>
+      <div><h2 data-roll>Ask us anything</h2><p class="lead soft" style="margin-top:20px">Not sure which plan fits, or nervous about your first visit? Write to us. This form is a demo, so nothing is sent yet.</p></div>
       <form id="message" novalidate>
         <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" required></div><div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required></div>
         <div class="field"><label for="text">Question</label><textarea id="text" name="text" required></textarea></div>
@@ -60,7 +60,9 @@
     </div>
   </footer>
   <div class="toast" id="toast" role="status"></div>
+  <script src="vendor/lenis.min.js"></script>
   <script src="js/gym.js"></script>
   <script src="js/the-gym.js"></script>
+  <script src="js/motion.js"></script>
 </body>
 </html>
