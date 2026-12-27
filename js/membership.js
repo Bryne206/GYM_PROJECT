@@ -8,7 +8,7 @@ $("#options").innerHTML = Object.entries(PLANS).map(([id, p]) => `
     <div><h3>${p.name}</h3><span class="soft">${p.months === 1 ? "Renew when you like" : money(p.price / p.months) + " a month"}</span></div>
     <div class="price"><strong>${money(p.price)}</strong></div></label>`).join("");
 $("#extras").insertAdjacentHTML("beforeend", Object.entries(EXTRAS).map(([id, x]) => `
-  <label class="check"><input type="checkbox" value="${id}" ${cart.extras.includes(id) ? "checked" : ""}>
+  <label class="check"><input type="checkbox" value="${id}" ${cart.extras.includes(id) ? "checked" : ""}><i class="checkmark"></i>
     <span>${x.name}<small>${x.note}</small></span><b data-extra="${id}"></b></label>`).join(""));
 
 function update() {

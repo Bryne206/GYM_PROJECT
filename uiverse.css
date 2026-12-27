@@ -1,0 +1,70 @@
+/* Elements from uiverse.io (MIT licence, see uiverse-LICENSE.txt), recoloured
+   and resized for this site, with keyboard focus added. */
+
+/* Button fill on hover, by LeryLey (big-baboon-18) */
+.btn { position: relative; overflow: hidden; isolation: isolate; --fill: var(--red-deep); }
+.btn::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: -15px;
+  bottom: 0;
+  width: 0;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--fill);
+  transform: translateY(50%);
+  transition: width .5s;
+}
+.btn.dark { --fill: var(--red); }
+.btn.light { --fill: var(--steel-mid); }
+.btn.line { --fill: rgb(0 0 0 / .14); }
+.btn:is(:hover, :focus-visible):not(:disabled)::before { width: calc(200% + 60px); }
+.btn:hover { background: var(--red); }
+.btn.dark:hover { background: var(--ink); }
+.btn.light:hover { background: var(--white); }
+.btn.line:hover { background: transparent; }
+.btn:disabled:hover { background: var(--steel); }
+
+/* Round checkbox, by Praashoo7 (white-seahorse-98) */
+.check input { position: absolute; opacity: 0; }
+.check { position: relative; }
+.checkmark { position: relative; width: 34px; height: 34px; border-radius: 50%; background: #75818c; transition: .4s; }
+.check:hover .checkmark { box-shadow: inset 6px 6px 8px #626d77, inset -6px -6px 8px #8b97a2; }
+.check input:checked ~ .checkmark { background: var(--red); box-shadow: none; transform: rotateX(360deg); }
+.checkmark::after { content: ""; position: absolute; display: none; left: 13px; top: 8px; width: 8px; height: 14px; border: solid var(--white); border-width: 0 3px 3px 0; transform: rotate(45deg); }
+.check input:checked ~ .checkmark::after { display: block; }
+.check input:focus-visible ~ .checkmark { outline: 3px solid var(--blue); outline-offset: 3px; }
+
+/* Steel switch, by vinodjangid07 (lucky-mole-65) */
+.switch { position: relative; display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-weight: 700; cursor: pointer; }
+.switch input { position: absolute; opacity: 0; }
+.toggleSwitch { position: relative; width: 80px; height: 40px; border-radius: 20px; background: var(--steel-mid); transition: .3s; }
+.toggleSwitch::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 40px;
+  border-radius: 50%;
+  background: conic-gradient(#686868, white, #686868, white, #686868);
+  box-shadow: 5px 2px 7px rgb(8 8 8 / .3);
+  transition: .3s;
+}
+.switch input:checked + .toggleSwitch { background: var(--blue); }
+.switch input:checked + .toggleSwitch::after { transform: translateX(100%); }
+.switch input:focus-visible + .toggleSwitch { outline: 3px solid var(--blue); outline-offset: 3px; }
+
+/* Flipping payment card, by Praashoo7 (black-lizard-62) */
+.flip-card { display: block; width: min(100%, 380px); aspect-ratio: 1.586; margin-bottom: 24px; padding: 0; border: 0; background: none; perspective: 1000px; color: var(--white); text-align: left; }
+.flip-card-inner { position: relative; display: block; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform .8s; }
+.flip-card[aria-pressed="true"] .flip-card-inner { transform: rotateY(180deg); }
+.flip-card-front, .flip-card-back { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 24px; border-radius: 20px; background: var(--ink); backface-visibility: hidden; }
+.flip-card-back { transform: rotateY(180deg); padding-inline: 0; }
+.flip-card .display { font-size: 1.75rem; }
+.flip-card .chip { width: 46px; height: 34px; border-radius: 8px; background: linear-gradient(90deg, transparent 48%, #8b6914 48% 52%, transparent 52%), linear-gradient(transparent 46%, #8b6914 46% 54%, transparent 54%), #e3bd5c; }
+.flip-card .number { font-size: clamp(1.2rem, 5.6vw, 1.5rem); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+.flip-card .row { display: flex; justify-content: space-between; gap: 16px; }
+.flip-card .row span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.flip-card .strip { height: 46px; background: #000; }
+.flip-card .code { margin-inline: 24px; padding: 8px 14px; border-radius: 6px; background: var(--steel); color: var(--ink); text-align: right; }
+.flip-card .back-note { margin-inline: 24px; font-size: 1rem; }
