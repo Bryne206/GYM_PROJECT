@@ -1,121 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AJ IRON GYM</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AJ Iron Gym</title>
+  <meta name="description" content="Strength training, cardio and one-on-one coaching for serious athletes and beginners alike.">
+  <meta name="theme-color" content="#cc121b">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="gym.css">
 </head>
-
-<body>
-
-  <!-- NAVBAR -->
-  <nav>
-    <h1>AJ IRON GYM</h1>
-    <ul>
-      <li><a href="#">Home</a></li>
-      <li><a href="#">About</a></li>
-      <li><a href="#">Programs</a></li>
-      <li><a href="#">Gallery</a></li>
-    </ul>
-  </nav>
-
-  <!-- HERO-SECTion -->
-  <div class="hero">
-    <div class="hero-content">
-      <h2>Train With <span>Intensity</span></h2>
-      <p>Build strength, confidence, and discipline in a powerful environment.</p>
-      <a href="#" class="btn">Join Now</a>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-current="page"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="14.5" fill="none" stroke="#cc121b" stroke-width="1.5"/><circle cx="20" cy="20" r="5.5" fill="#cc121b"/></svg>AJ Iron Gym</a>
+      <button class="menu btn small line" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="programs.html">Programs</a>
+        <a href="classes.html">Classes</a>
+        <a href="membership.html">Membership</a>
+        <a href="the-gym.html">The gym</a>
+        <a class="btn small light" href="account.html">My gym</a>
+      </nav>
     </div>
-  </div>
-
-  <!---------- WHAT WE ARE ABOUT -->
-  <section class="reveal">
-    <h2 class="section-title">About <span>Us</span></h2>
-    <div class="about">
-      <img src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1" alt="Gym training">
-      <div class="about-text">
-        <p>
-          AJ Iron Gym is built for serious athletes and beginners alike.
-          We focus on results, discipline, and a strong community.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- THE PROGRAMS WE OFFER----------->
-  <section class="reveal">
-    <h2 class="section-title">Our <span>Programs</span></h2>
-    <div class="programs">
-      <div class="program-card">
-        <img src="https://images.unsplash.com/photo-1517964603305-721ff24c04d8">
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-text">
+        <h1>Everyone starts with an empty bar.</h1>
         <div>
-          <h3>Strength Training</h3>
-          <p>Build muscle and raw power.</p>
+          <p class="lead">Build strength, confidence and discipline at AJ Iron Gym.</p>
+          <div class="btn-row"><a class="btn light" href="membership.html">See memberships</a><a class="btn line" href="classes.html">Book a class</a></div>
         </div>
       </div>
+      <div class="bar" aria-hidden="true"><div class="sleeve left"></div><div class="collar"></div><div class="shaft"></div><div class="collar"></div><div class="sleeve right"></div></div>
+      <div class="wrap loader-panel">
+        <div class="total"><output id="total" for="plates">20 kg</output><p id="remark">Just the bar. This is where everyone starts.</p></div>
+        <div class="plate-buttons" id="plates" role="group" aria-label="Load the bar"></div>
+        <div class="hero-actions"><button class="btn small light" type="button" id="save">Save this lift</button><button class="btn small line" type="button" id="off">Take a pair off</button></div>
+      </div>
+    </section>
 
-      <div class="program-card">
-        <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e">
-        <div>
-          <h3>Cardio Fitness</h3>
-          <p>Burn fat and improve endurance.</p>
+    <section class="section wrap about">
+      <img src="images/rack.jpg" alt="A long rack of dumbbells with a member training at the far end" width="1800" height="1200">
+      <div>
+        <h2>For serious athletes and beginners alike.</h2>
+        <p class="lead">We focus on results, discipline and a strong community. If you have never touched a barbell, a coach will show you how.</p>
+        <a class="btn dark" href="the-gym.html">Look around the gym</a>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="head-row"><h2>Three ways to train</h2><a class="btn line" href="programs.html">Compare programs</a></div>
+      <div class="trio">
+        <a href="programs.html#strength"><img src="images/strength.jpg" alt="" loading="lazy"><div><h3 class="display">Strength training</h3><p>Build muscle and raw power.</p></div></a>
+        <a href="programs.html#cardio"><img src="images/cardio.jpg" alt="" loading="lazy"><div><h3 class="display">Cardio fitness</h3><p>Burn fat and improve endurance.</p></div></a>
+        <a href="programs.html#coaching"><img src="images/coaching.jpg" alt="" loading="lazy" style="object-position:50% 25%"><div><h3 class="display">Personal coaching</h3><p>One-on-one expert training.</p></div></a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="head-row"><h2>Longer plan, bigger plate</h2><p class="lead soft">The number on each plate is how many months you get. The more months, the less each one costs.</p></div>
+        <div class="plans">
+          <a class="plan-link" href="membership.html?plan=monthly" data-plan-disc="monthly" style="--size:58%"><span><strong>Monthly</strong><span data-plan-price="monthly"></span></span></a>
+          <a class="plan-link" href="membership.html?plan=quarter" data-plan-disc="quarter" style="--size:72%"><span><strong>3 months</strong><span data-plan-price="quarter"></span></span></a>
+          <a class="plan-link" href="membership.html?plan=half" data-plan-disc="half" style="--size:86%"><span><strong>6 months</strong><span data-plan-price="half"></span></span></a>
+          <a class="plan-link" href="membership.html?plan=annual" data-plan-disc="annual" style="--size:100%"><span><strong>Annual</strong><span data-plan-price="annual"></span></span></a>
         </div>
       </div>
+    </section>
 
-      <div class="program-card">
-        <img src="https://images.unsplash.com/photo-1594737625785-c0c4c8b8a5aa">
-        <div>
-          <h3>Personal Coaching</h3>
-          <p>One-on-one expert training.</p>
-        </div>
-      </div>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <p>© 2026 AJ Iron Gym. Demo site: prices and class times are samples, and nothing is charged.</p>
+      <ul>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="the-gym.html#ask">Ask a question</a></li>
+        <li><a href="account.html">My gym</a></li>
+      </ul>
     </div>
-  </section>
-
-  <!-- THIS IS THE GYM GALLERY -->
-  <section class="reveal">
-    <h2 class="section-title">Gym <span>Gallery</span></h2>
-    <div class="gallery">
-      <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba">
-      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438">
-      <img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba">
-      <img src="https://images.unsplash.com/photo-1534367610401-9f5ed68180aa">
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <div class="cta">
-    <h2>Transform Your Body Today</h2>
-    <a href="membership.html" class="btn">Get Membership</a>
-  </div>
-
-  <!-- FOOTER -->
-  <footer>
-    © 2026 Iron Core Gym. All Rights Reserved.
   </footer>
-
-<script>
-  const sections = document.querySelectorAll(".reveal");
-
-  function revealOnScroll() {
-    sections.forEach(section => {
-      const sectionTop = section.getBoundingClientRect().top;
-      const screenHeight = window.innerHeight;
-      
-      if (sectionTop < screenHeight - 100) {
-        section.classList.add("active");
-      }
-    });
-  }
-  window.addEventListener("scroll", revealOnScroll);
-  revealOnScroll();
-  
-  const toggle = document.querySelector(".cta a");
-  const body = document.querySelector("body");
-  toggle.addEventListener("click", () => {
-    body.style.backgroundColor = 'green';
-  })
-</script>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/gym.js"></script>
+  <script src="js/home.js"></script>
 </body>
 </html>

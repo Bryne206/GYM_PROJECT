@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The gym | AJ Iron Gym</title>
+  <meta name="description" content="Look around AJ Iron Gym and ask us a question.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="gym.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#cc121b"/><circle cx="20" cy="20" r="14.5" fill="none" stroke="#fff" stroke-width="1.5"/><circle cx="20" cy="20" r="5.5" fill="#fff"/></svg>AJ Iron Gym</a>
+      <button class="menu btn small line" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="programs.html">Programs</a>
+        <a href="classes.html">Classes</a>
+        <a href="membership.html">Membership</a>
+        <a href="the-gym.html" aria-current="page">The gym</a>
+        <a class="btn small dark" href="account.html">My gym</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap page-head"><h1>Look around</h1><p class="lead">A gym built for serious athletes and beginners alike. Tap any photo to see it larger.</p></div>
+    <div class="wrap"><div class="gallery">
+        <button type="button"><img src="images/rack.jpg" alt="Rows of dumbbells on the main floor" loading="lazy"></button>
+        <button type="button"><img src="images/grip.jpg" alt="A lifter tightening their grip on a barbell" loading="lazy"></button>
+        <button type="button"><img src="images/squat.jpg" alt="A member with a barbell across their back" loading="lazy"></button>
+        <button type="button"><img src="images/floor.jpg" alt="The open training floor with treadmills by the windows" loading="lazy"></button>
+        <button type="button"><img src="images/row.jpg" alt="A member doing a dumbbell row on a bench" loading="lazy"></button>
+        <button type="button"><img src="images/deadlift.jpg" alt="A lifter setting up for a deadlift" loading="lazy"></button>
+        <button type="button"><img src="images/pulldown.jpg" alt="A man training his back at the rack" loading="lazy"></button>
+        <button type="button"><img src="images/squat-rack.jpg" alt="Racks and benches in morning light" loading="lazy"></button>
+        <button type="button"><img src="images/rest.jpg" alt="A member resting between sets" loading="lazy"></button>
+      </div></div>
+    <section class="section wrap split" id="ask">
+      <div><h2>Ask us anything</h2><p class="lead soft" style="margin-top:20px">Not sure which plan fits, or nervous about your first visit? Write to us. This form is a demo, so nothing is sent yet.</p></div>
+      <form id="message" novalidate>
+        <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" required></div><div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="text">Question</label><textarea id="text" name="text" required></textarea></div>
+        <button class="btn" type="submit">Send question</button>
+      </form>
+    </section>
+    <dialog id="box" aria-label="Photo"><img id="box-img" alt=""><div class="btn-row"><button class="btn small light" id="prev" type="button">Previous</button><button class="btn small light" id="next" type="button">Next</button><button class="btn small line" id="close" type="button">Close</button></div></dialog>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <p>© 2026 AJ Iron Gym. Demo site: prices and class times are samples, and nothing is charged.</p>
+      <ul>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="the-gym.html#ask">Ask a question</a></li>
+        <li><a href="account.html">My gym</a></li>
+      </ul>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/gym.js"></script>
+  <script src="js/the-gym.js"></script>
+</body>
+</html>

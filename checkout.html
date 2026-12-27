@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout | AJ Iron Gym</title>
+  <meta name="description" content="Demo checkout for AJ Iron Gym memberships.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="gym.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#cc121b"/><circle cx="20" cy="20" r="14.5" fill="none" stroke="#fff" stroke-width="1.5"/><circle cx="20" cy="20" r="5.5" fill="#fff"/></svg>AJ Iron Gym</a>
+      <button class="menu btn small line" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="programs.html">Programs</a>
+        <a href="classes.html">Classes</a>
+        <a href="membership.html">Membership</a>
+        <a href="the-gym.html">The gym</a>
+        <a class="btn small dark" href="account.html">My gym</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap page-head" style="padding-bottom:24px"><h1 style="font-size:clamp(3rem,6vw,5.5rem)">Checkout</h1></div>
+    <div class="wrap" id="nothing" style="padding-bottom:var(--gap)" hidden><div class="empty"><h2 style="font-size:2.5rem">Nothing to pay for yet</h2><p>Choose a membership first.</p><a class="btn" href="membership.html">See memberships</a></div></div>
+    <div class="wrap chooser" id="shop" style="padding-bottom:var(--gap)">
+      <div>
+        <ol class="steps"><li aria-current="step">Your details</li><li>Payment</li><li>Done</li></ol>
+        <section class="stage" id="details">
+          <h2>Who is joining?</h2>
+          <form novalidate>
+            <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+            <div class="pair"><div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required></div><div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div></div>
+            <div class="field"><label for="goals">Your fitness goals (optional)</label><textarea id="goals" name="goals"></textarea></div>
+            <button class="btn" type="submit">Continue to payment</button>
+          </form>
+        </section>
+        <section class="stage" id="payment" hidden>
+          <h2>How would you like to pay?</h2>
+          <p class="demo-note">This is a demo. The payment details are filled in for you and no money moves.</p>
+          <p class="error" id="pay-error" role="alert" style="margin-bottom:20px" hidden>The demo payment was declined. Choose “Goes through” below and pay again.</p>
+          <form>
+            <fieldset class="seg"><legend class="skip">Payment method</legend><label><input type="radio" name="method" value="card" checked> Card</label><label><input type="radio" name="method" value="momo"> Mobile money</label></fieldset>
+            <div id="card">
+              <div class="field"><label for="num">Card number</label><input id="num" value="4242 4242 4242 4242" readonly></div>
+              <div class="pair"><div class="field"><label for="exp">Expiry</label><input id="exp" value="12 / 30" readonly></div><div class="field"><label for="cvc">Security code</label><input id="cvc" value="123" readonly></div></div>
+            </div>
+            <div id="momo" hidden><div class="field"><label for="wallet">Mobile money number</label><input id="wallet" value="000 000 0000" readonly></div></div>
+            <div class="field"><label for="result">Try the demo payment as</label><select id="result" name="result"><option value="ok">Goes through</option><option value="declined">Gets declined</option></select></div>
+            <div class="btn-row"><button class="btn" type="submit">Pay with demo money</button><button class="btn line" type="button" id="back">Back</button></div>
+          </form>
+        </section>
+        <section class="stage working" id="working" hidden>
+          <div class="bar" aria-hidden="true"><div class="sleeve left" id="bar-left"></div><div class="collar"></div><div class="shaft"></div><div class="collar"></div><div class="sleeve right" id="bar-right"></div></div>
+          <h2>Loading your membership</h2>
+        </section>
+        <section class="stage" id="done" hidden>
+          <h2 id="welcome"></h2>
+          <p class="lead">Your membership has started and your pass is ready.</p>
+          <dl class="lines receipt" id="receipt"></dl>
+          <div class="btn-row"><a class="btn" href="account.html">Open my pass</a><a class="btn line" href="classes.html">Book a class</a><button class="btn line" type="button" id="print">Print receipt</button></div>
+        </section>
+      </div>
+      <aside class="summary" id="order" aria-label="Your order">
+        <h2>Your order</h2>
+        <dl class="lines" id="lines" aria-live="polite"></dl>
+        <form class="promo" id="promo"><input id="code" aria-label="Promo code" placeholder="Try IRON10" autocomplete="off"><button class="btn light" type="submit">Apply</button></form>
+        <p class="promo-msg" id="promo-msg" role="status"></p>
+        <a href="membership.html">Change your order</a>
+      </aside>
+    </div>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <p>© 2026 AJ Iron Gym. Demo site: prices and class times are samples, and nothing is charged.</p>
+      <ul>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="the-gym.html#ask">Ask a question</a></li>
+        <li><a href="account.html">My gym</a></li>
+      </ul>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/gym.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>
