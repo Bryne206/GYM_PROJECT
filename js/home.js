@@ -49,12 +49,15 @@ update();
 
 /* The opening: two pairs slide on, unless the visitor gets there first. */
 const open = () => [[20, 250], [10, 650]].forEach(([kg, wait]) => setTimeout(() => touched || add(kg), wait));
-addEventListener("bar:ready", open, { once: true });
+/* In the installed app, wait until the opening screen has gone. */
+const start = () => document.documentElement.classList.contains("launching") && !document.documentElement.classList.contains("launched")
+  ? addEventListener("app:open", open, { once: true }) : open();
+addEventListener("bar:ready", start, { once: true });
 /* No WebGL, or barbell.js failed to load: use the flat barbell. */
 function useFlatBar() {
   if ($("#barbell").classList.contains("ready")) return;
   $(".arena").classList.add("no-3d");
-  open();
+  start();
 }
 
 /* The first screen gives way to the second as the page scrolls. */
