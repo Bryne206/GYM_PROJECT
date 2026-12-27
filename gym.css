@@ -91,14 +91,10 @@ h3 { font-size: 1.375rem; line-height: 1.25; font-weight: 750; }
   text-decoration: none;
   transition: background-color .25s, color .25s, box-shadow .25s, transform .5s var(--glide);
 }
-.btn:hover { background: var(--red-deep); }
 .btn:active { transform: scale(.97); }
 .btn.dark { background: var(--ink); }
-.btn.dark:hover { background: #000; }
 .btn.light { background: var(--white); color: var(--ink); }
-.btn.light:hover { background: var(--steel); }
 .btn.line { background: transparent; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
-.btn.line:hover { background: rgb(0 0 0 / .1); }
 .btn.small { min-height: 44px; padding: 8px 20px; font-size: 1rem; }
 .btn:disabled { background: var(--steel); color: var(--ink-soft); box-shadow: none; cursor: not-allowed; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
@@ -190,7 +186,6 @@ h3 { font-size: 1.375rem; line-height: 1.25; font-weight: 750; }
 .extras { margin-top: 40px; display: grid; gap: 4px; }
 .extras legend { font-size: 1.375rem; font-weight: 750; margin-bottom: 8px; }
 .check { display: grid; grid-template-columns: auto 1fr auto; gap: 16px; align-items: center; padding: 14px 0; cursor: pointer; }
-.check input { width: 26px; height: 26px; accent-color: var(--red); margin: 0; }
 .check small { display: block; font-size: 1rem; color: var(--ink-soft); }
 
 .summary { position: sticky; top: 100px; background: var(--ink); color: var(--white); border-radius: 28px; padding: 32px; }
@@ -319,6 +314,7 @@ dialog .btn-row { justify-content: center; margin-top: 18px; }
   .slot > div { grid-column: 1 / -1; }
   .gallery { grid-auto-rows: 210px; }
   .gallery button, .gallery button:is(:nth-child(1), :nth-child(6), :nth-child(9)) { grid-column: span 12; }
+  .steps { gap: 8px 16px; font-size: 1rem; }
   .summary { padding: 24px; }
   .facts div { grid-template-columns: 1fr; gap: 0; }
 }
@@ -327,5 +323,5 @@ dialog .btn-row { justify-content: center; margin-top: 18px; }
   @view-transition { navigation: none; }
 }
 @media print {
-  .top, .foot, .toast, .steps, .btn-row, .summary, .closing { display: none; }
+  .btn, .top, .foot, .toast, .steps, .btn-row, .summary, .closing { display: none; }
 }

@@ -14,12 +14,12 @@ function draw() {
         <p class="display">${esc(m.name)}</p>
         <p><b>${p.name}</b>, ${m.frozenAt ? "frozen" : "until " + longDate(m.end)}<br>${m.ref}</p>
       </div>
-      <p class="lead" style="margin-block:20px">${m.frozenAt ? `Frozen with ${left} days left. The days start again when you unfreeze.` : `${left} days left.`}
+      <p class="lead" style="margin-block:20px">${m.frozenAt ? `Frozen with ${left} days left. The days start again when you switch this off.` : `${left} days left.`}
         ${visits.length ? `${visits.length} ${visits.length === 1 ? "visit" : "visits"} so far.` : ""}</p>
       <div class="btn-row">
         <button class="btn" data-do="checkin" ${today || m.frozenAt ? "disabled" : ""}>${today ? "Checked in today" : "Check in"}</button>
-        <button class="btn line" data-do="freeze">${m.frozenAt ? "Unfreeze" : "Freeze"}</button>
         <a class="btn line" href="membership.html">Change plan</a>
+        <label class="switch"><input type="checkbox" role="switch" data-do="freeze" ${m.frozenAt ? "checked" : ""}><span class="toggleSwitch"></span>Freeze</label>
       </div>`;
   } else {
     $("#pass").innerHTML = `<div class="empty"><h3>No membership yet</h3><p>Pick a plan and your pass appears here.</p>

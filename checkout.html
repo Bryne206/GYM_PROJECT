@@ -9,6 +9,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="gym.css">
+  <link rel="stylesheet" href="uiverse.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -47,8 +48,12 @@
           <form>
             <fieldset class="seg"><legend class="skip">Payment method</legend><label><input type="radio" name="method" value="card" checked> Card</label><label><input type="radio" name="method" value="momo"> Mobile money</label></fieldset>
             <div id="card">
-              <div class="field"><label for="num">Card number</label><input id="num" value="4242 4242 4242 4242" readonly></div>
-              <div class="pair"><div class="field"><label for="exp">Expiry</label><input id="exp" value="12 / 30" readonly></div><div class="field"><label for="cvc">Security code</label><input id="cvc" value="123" readonly></div></div>
+              <button class="flip-card" id="flip" type="button" aria-pressed="false" aria-label="Demo card ending 4242. Turn it over">
+                <span class="flip-card-inner">
+                  <span class="flip-card-front"><span class="display">Demo card</span><span class="chip"></span><span class="number">4242 4242 4242 4242</span><span class="row"><span id="card-name"></span><span>12/30</span></span></span>
+                  <span class="flip-card-back"><span class="strip"></span><span class="code">123</span><span class="back-note">Not a real card. Tap to turn it back.</span></span>
+                </span>
+              </button>
             </div>
             <div id="momo" hidden><div class="field"><label for="wallet">Mobile money number</label><input id="wallet" value="000 000 0000" readonly></div></div>
             <div class="field"><label for="result">Try the demo payment as</label><select id="result" name="result"><option value="ok">Goes through</option><option value="declined">Gets declined</option></select></div>

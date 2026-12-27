@@ -37,7 +37,12 @@ $("#details form").addEventListener("submit", e => {
   e.preventDefault();
   if (!checkForm(e.target)) return;
   details = Object.fromEntries(new FormData(e.target));
+  $("#card-name").textContent = details.name.trim();
   show("payment", 1);
+});
+$("#flip").addEventListener("click", e => {
+  const b = e.currentTarget;
+  b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") !== "true");
 });
 $("#back").addEventListener("click", () => show("details", 0));
 
