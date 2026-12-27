@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My gym | AJ Iron Gym</title>
+  <meta name="description" content="Your pass, booked classes and saved lifts.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="gym.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#cc121b"/><circle cx="20" cy="20" r="14.5" fill="none" stroke="#fff" stroke-width="1.5"/><circle cx="20" cy="20" r="5.5" fill="#fff"/></svg>AJ Iron Gym</a>
+      <button class="menu btn small line" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="programs.html">Programs</a>
+        <a href="classes.html">Classes</a>
+        <a href="membership.html">Membership</a>
+        <a href="the-gym.html">The gym</a>
+        <a class="btn small dark" href="account.html" aria-current="page">My gym</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap page-head"><h1 id="hello">My gym</h1><p class="lead">Your pass, booked classes and saved lifts. All of it is kept in this browser only.</p></div>
+    <div class="wrap dash" id="dash" style="padding-bottom:var(--gap)">
+      <div id="pass"></div>
+      <div>
+        <section><h2>Booked classes</h2><div id="bookings"></div></section>
+        <section><h2>Saved lifts</h2><div id="lifts"></div></section>
+        <button class="textbtn" type="button" id="reset" style="margin-top:32px">Clear demo data</button>
+      </div>
+    </div>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <p>© 2026 AJ Iron Gym. Demo site: prices and class times are samples, and nothing is charged.</p>
+      <ul>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="the-gym.html#ask">Ask a question</a></li>
+        <li><a href="account.html">My gym</a></li>
+      </ul>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/gym.js"></script>
+  <script src="js/account.js"></script>
+</body>
+</html>

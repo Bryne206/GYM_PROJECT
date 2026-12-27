@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programs | AJ Iron Gym</title>
+  <meta name="description" content="Strength training, cardio fitness and personal coaching at AJ Iron Gym.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="gym.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#cc121b"/><circle cx="20" cy="20" r="14.5" fill="none" stroke="#fff" stroke-width="1.5"/><circle cx="20" cy="20" r="5.5" fill="#fff"/></svg>AJ Iron Gym</a>
+      <button class="menu btn small line" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="programs.html" aria-current="page">Programs</a>
+        <a href="classes.html">Classes</a>
+        <a href="membership.html">Membership</a>
+        <a href="the-gym.html">The gym</a>
+        <a class="btn small dark" href="account.html">My gym</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap page-head"><h1>Pick how you want to train</h1><p class="lead">Every membership includes all three. Start with one and move between them whenever you like.</p></div>
+    <div class="wrap" style="padding-bottom:var(--gap)">
+      <section class="program" id="strength">
+        <img src="images/strength.jpg" alt="A member pressing a loaded barbell overhead in a rack">
+        <div><h2>Strength training</h2><p class="lead">Build muscle and raw power with the squat, press and deadlift.</p><dl class="facts"><div><dt>Good for</dt><dd>Getting stronger, or learning to lift from nothing</dd></div><div><dt>You will use</dt><dd>Barbells, racks, dumbbells</dd></div><div><dt>Class size</dt><dd>Up to 12</dd></div></dl><a class="btn" href="classes.html?kind=Strength">See strength classes</a></div>
+      </section>
+      <section class="program" id="cardio">
+        <img src="images/cardio.jpg" alt="A man training with heavy battle ropes">
+        <div><h2>Cardio fitness</h2><p class="lead">Burn fat and improve endurance with ropes, rowers and intervals.</p><dl class="facts"><div><dt>Good for</dt><dd>Stamina, weight loss, a hard forty minutes</dd></div><div><dt>You will use</dt><dd>Battle ropes, rowers, treadmills</dd></div><div><dt>Class size</dt><dd>Up to 18</dd></div></dl><a class="btn" href="classes.html?kind=Cardio">See cardio classes</a></div>
+      </section>
+      <section class="program" id="coaching">
+        <img src="images/coaching.jpg" alt="A man curling a heavy barbell">
+        <div><h2>Personal coaching</h2><p class="lead">One-on-one expert training, built around what you want to change.</p><dl class="facts"><div><dt>Good for</dt><dd>A clear goal, an old injury, a stuck lift</dd></div><div><dt>You will use</dt><dd>A plan written for you</dd></div><div><dt>Class size</dt><dd>You and a coach, or a coaching hour for three</dd></div></dl><a class="btn" href="classes.html?kind=Coaching">See coaching hours</a></div>
+      </section>
+    </div>
+    <section class="closing">
+      <div class="wrap">
+        <h2>Come and lift with us.</h2>
+        <div class="btn-row"><a class="btn light" href="membership.html">See memberships</a><a class="btn line" href="classes.html">Book a class</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <p>© 2026 AJ Iron Gym. Demo site: prices and class times are samples, and nothing is charged.</p>
+      <ul>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="the-gym.html#ask">Ask a question</a></li>
+        <li><a href="account.html">My gym</a></li>
+      </ul>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/gym.js"></script>
+</body>
+</html>
