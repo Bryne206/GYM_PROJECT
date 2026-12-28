@@ -62,8 +62,9 @@ function useFlatBar() {
 
 /* The first screen gives way to the second as the page scrolls. */
 const stage = $(".arena");
+const pin = $(".pin");
 function swap() {
-  const room = stage.offsetHeight - innerHeight;
+  const room = stage.offsetHeight - pin.offsetHeight;
   const second = room > 50 && -stage.getBoundingClientRect().top / room > 0.3;
   stage.classList.toggle("second", second);
   $(".scene-one").inert = second;
