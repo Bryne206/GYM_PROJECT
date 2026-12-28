@@ -5,6 +5,7 @@ import * as T from "../vendor/three.min.js";
 
 const canvas = document.querySelector("#barbell");
 const stage = document.querySelector(".arena");
+const pin = document.querySelector(".pin");
 const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const lerp = (a, b, t) => a + (b - a) * t;
 const ease = t => t * t * (3 - 2 * t);
@@ -172,7 +173,8 @@ if (!still) addEventListener("pointermove", e => {
   pointer.y = e.clientY / innerHeight - 0.5;
 });
 
-/* Two poses: across the screen, then turned so the plates face the visitor. */
+/* Two poses: across the screen, then turned so the plates face the visitor.
+   On a phone the bar turns but keeps its size, so it never seems to zoom. */
 let poses;
 function resize() {
   const { clientWidth: w, clientHeight: h } = canvas;
@@ -183,7 +185,7 @@ function resize() {
   const wide = 2 * camera.position.z * Math.tan((camera.fov * Math.PI) / 360) * camera.aspect;
   poses = w > 760
     ? [{ x: 0, y: -0.4, turn: -0.14, tip: 0.08, size: Math.min(1.5, wide * 0.41) }, { x: wide * 0.2, y: -0.06, turn: -1.2, tip: 0.12, size: Math.min(2, wide * 0.5) }]
-    : [{ x: 0.04, y: -0.06, turn: -0.66, tip: 0.14, size: 0.98 }, { x: 0.02, y: -0.42, turn: -1.2, tip: 0.16, size: 1.3 }];
+    : [{ x: 0.04, y: -0.06, turn: -0.66, tip: 0.14, size: 0.98 }, { x: 0.02, y: -0.38, turn: -1.08, tip: 0.14, size: 0.98 }];
   wake();
 }
 
@@ -192,7 +194,7 @@ let look = { x: 0, y: 0 };
 let clock = 0;
 function step(dt) {
   clock += dt;
-  const room = stage.offsetHeight - innerHeight;
+  const room = stage.offsetHeight - pin.offsetHeight;
   const target = still || room < 50 ? 0 : Math.min(1, Math.max(0, -stage.getBoundingClientRect().top / room));
   at = damp(at, target, 9, dt);
   const p = ease(Math.min(1, at / 0.55));

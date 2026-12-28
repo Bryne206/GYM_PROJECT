@@ -3,11 +3,18 @@
 if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
   const lenis = new Lenis({ lerp: 0.1, anchors: true });
   const drifting = $$("[data-drift]");
+  /* A phone's address bar changes the window height while scrolling. Only a
+     change of width counts, so photos don't jump when it hides. */
+  let tall = innerHeight;
+  let wide = innerWidth;
+  addEventListener("resize", () => {
+    if (innerWidth !== wide) { wide = innerWidth; tall = innerHeight; }
+  });
   const drift = () => {
     for (const img of drifting) {
       const box = img.parentElement.getBoundingClientRect();
       if (box.bottom < 0 || box.top > innerHeight) continue;
-      const mid = (box.top + box.height / 2 - innerHeight / 2) / innerHeight;
+      const mid = (box.top + box.height / 2 - tall / 2) / tall;
       img.style.translate = `0 ${(mid * -9).toFixed(2)}%`;
     }
   };
