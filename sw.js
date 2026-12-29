@@ -1,13 +1,13 @@
 /* Lets the installed app open without a connection. Pages, styles and scripts
    come from the network first, so a new version shows straight away. Photos,
    fonts and libraries rarely change, so they come from the saved copy first. */
-const CACHE = "aj-iron-gym-1";
+const CACHE = "aj-iron-gym-2";
 const FILES = [
   "index.html", "programs.html", "classes.html", "membership.html", "checkout.html", "account.html", "the-gym.html",
   "gym.css", "uiverse.css", "favicon.svg", "manifest.webmanifest",
   "js/theme.js", "js/gym.js", "js/app.js", "js/motion.js", "js/home.js", "js/barbell.js", "js/classes.js", "js/membership.js",
   "js/checkout.js", "js/account.js", "js/the-gym.js", "vendor/lenis.min.js", "vendor/three.min.js",
-  "fonts/sofia-sans-latin-wght-normal.woff2", "fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2", "icons/icon-192.png",
+  "fonts/sofia-sans-latin-wght-normal.woff2", "fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2", "icons/aj-192.png",
 ];
 
 addEventListener("install", e => {
